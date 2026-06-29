@@ -1,0 +1,6 @@
+{
+  "name": "Course Builder",
+  "description": "A fully featured interactive course builder with rich styling, multi-unit organization, media embeds, aligned tables, and instant clean HTML generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
